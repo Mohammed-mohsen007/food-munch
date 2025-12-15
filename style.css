@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.food-munch-logo {
+    height: 45px;
+    width: 40px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+    background-color: #ffffff;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.nav-link {
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Smooth hover color */
+.nav-link:hover {
+    color: #ff5722 !important;
+    transform: translateY(-2px);
+}
+
+/* Add underline effect */
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #ff5722;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+
+.nav-link.active {
+    color: #ff5722 !important;
+    /* Highlight color */
+    font-weight: 600;
+}
+
+/* Fade-in animation base */
+.fade-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+/* When the section becomes visible */
+.fade-section.visible {
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+
+#navitem1 {
+    color: #323f4b;
+    font-family: "Roboto";
+}
+
+#navitem2 {
+    color: #323f4b;
+    font-family: "Roboto";
+}
+
+#navitem3 {
+    color: #323f4b;
+    font-family: "Roboto";
+}
+
+.banner-section-food-munch {
+    background-image: url("images/foodmunch-banner-bg.png");
+    height: 100vh;
+    background-size: cover;
+}
+
+.banner-heading {
+    font-family: Bree Serif;
+    color: White;
+    font-size: 50px;
+    font-weight: 300;
+}
+
+.banner-caption {
+    font-family: "Roboto";
+    color: white;
+    font-size: 30px;
+    font-weight: 300;
+}
+
+.banner-button {
+    height: 60px;
+    width: 150px;
+    font-family: "Roboto";
+    font-size: 20px;
+    background-color: #d0b200;
+    color: white;
+    border-radius: 8px;
+    border-width: 0px;
+    margin-right: auto;
+}
+
+.banner-outline-button {
+    height: 60px;
+    width: 150px;
+    font-family: "Roboto";
+    background-color: transparent;
+    border-style: solid;
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: #d0b200;
+    color: #d0b200;
+    font-size: 20px;
+}
+
+.wcu-section-container {
+    background-color: #d4fae2;
+    background-size: cover;
+}
+
+.wcu-section-heading {
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.wcu-section-paragraph {
+    font-family: "Roboto";
+    font-size: 18px;
+    color: #4b4d4c;
+}
+
+.wcu-card {
+    background-color: #e8fcf0;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 8px;
+    border-color: #ffffff;
+    text-align: center;
+}
+
+.card-image {
+    height: 90px;
+    width: 80px;
+}
+
+.wcu-card-title {
+    font-family: "Bree Serif";
+    font-size: 22px;
+    font-weight: 400;
+    color: #000000;
+}
+
+.wcu-card-description {
+    font-family: Courier;
+    font-size: 17px;
+    color: #4b4d4c;
+}
+
+.offers {
+    font-weight: 300;
+    color: red;
+    font-style: italic;
+    font-family: Bree Serif;
+}
+
+.explore-menu-container {
+    background-color: #fffff0;
+}
+
+.explore-menu-heading {
+    font-family: "Roboto";
+    font-size: 25px;
+    font-weight: bold;
+    color: #000029;
+}
+
+.menu-card-image {
+    border-radius: 10px;
+}
+
+.menu-card-title {
+    font-family: Consolas;
+    font-size: 20px;
+    font-weight: 500;
+    color: #292929;
+}
+
+.menu-card-link {
+    font-family: "Roboto";
+    font-size: 12px;
+    color: #a1a310;
+    font-weight: 400;
+}
+
+.menu-card {
+    border-radius: 10px;
+}
+
+.healthy-food-section-container {
+    background-color: white;
+}
+
+.healthy-food-title {
+    font-family: "Roboto";
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.healthy-food-description {
+    font-family: "Roboto";
+    font-size: 15px;
+}
+
+.healthy-food-button {
+    background-color: #66662e;
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 12px;
+    padding: 5px;
+    border-radius: 8px;
+    border-style: none;
+    height: 35px;
+    width: 90px;
+}
+
+.Delivery-payment-section {
+    background-color: white;
+}
+
+.delivery-payment-title {
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.delivery-payment-description {
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.discount {
+    font-weight: 500;
+    color: green;
+}
+
+.delivery-payment-button {
+    background-color: #66662e;
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 12px;
+    padding: 5px;
+    border-radius: 8px;
+    border-style: none;
+    height: 35px;
+    width: 90px;
+}
+
+.delivery-payent-card-images {
+    height: 70px;
+    margin-right: 10px;
+}
+
+
+.thanking-customer-section-container {
+    background-color: #abab91;
+}
+
+.tanking-customer-title {
+    font-family: "Roboto";
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.thanking-customer-description {
+    font-family: "Roboto";
+    font-size: 15px;
+}
+
+.thanking-customer-button {
+    background-color: #66662e;
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 15px;
+    padding: 5px;
+    border-radius: 8px;
+    border-style: none;
+    height: 55px;
+    width: 140px;
+}
+
+.follow-us-section {
+    background-color: white;
+}
+
+.follow-us-heading {
+    text-align: center;
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.icon-style {
+    font-size: 36px;
+    color: #d0b200;
+}
+
+.icon-container {
+    background-color: #faf7e8;
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    margin: 15px;
+    padding-top: 22px;
+    padding-bottom: 14px;
+    padding-left: 22px;
+    padding-right: 16px;
+}
+
+.modal-title-style {
+    color: #66662e;
+    font-weight: bold;
+}
